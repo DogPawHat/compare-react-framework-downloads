@@ -21,3 +21,11 @@ It uses the public npm downloads API:
 
 - package totals from `/downloads/point/last-week/{package}`
 - per-version totals from `/versions/{package}/last-week`
+
+# Why is React Router split out
+
+react-router v7 has been out for neary 2 years and yet v6 is still huge. What gives?
+
+Well, i'll need to do some more trend analysis, but in a nutshell: Lovable
+
+Lovable has, since it's launch based on 3.5 Sonnet, alwayed used a template that has v6 as it's base. I belive this reduces massifly the amount of prompt and context tuning they have to do, since react-router v6 mostly shares the api with v5. so they belive making it churn out v6 code is a lot more simplier then the new patterns in v7.
